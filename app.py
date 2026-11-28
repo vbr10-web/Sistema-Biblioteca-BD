@@ -536,5 +536,4 @@ class SistemaBibliotecaMetro(tk.Tk):
 
 if __name__ == "__main__":
     app = SistemaBibliotecaMetro()
-    app.mainloop()C o m m i t   I n i c i a l  
- 
+    app.mainloop()
